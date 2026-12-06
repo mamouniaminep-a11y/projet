@@ -1,0 +1,40 @@
+\babel@toc {french}{}\relax 
+\contentsline {section}{\numberline {1}Définition et évolution de la recherche numérique}{3}{section.1}%
+\contentsline {section}{\numberline {2}Les principales technologies numériques}{4}{section.2}%
+\contentsline {section}{\numberline {3}Les avantages de la transformation numérique}{4}{section.3}%
+\contentsline {section}{\numberline {4}Les défis et les limites}{5}{section.4}%
+\contentsline {section}{\numberline {5}Perspectives et conclusion}{5}{section.5}%
+\contentsline {section}{\numberline {6}\color {blue!45!black} Les moteurs de recherche scientifiques}{6}{section.6}%
+\contentsline {subsection}{\numberline {6.1}\color {blue!45!black} Le rôle de Google Scholar}{6}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}\color {blue!45!black} Les fonctionnalités principales}{6}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}\color {blue!45!black} Vigilance face aux résultats en ligne}{6}{subsection.6.3}%
+\contentsline {section}{\numberline {7}\color {blue!45!black} Les bases de données scientifiques}{7}{section.7}%
+\contentsline {subsection}{\numberline {7.1}\color {blue!45!black} Panorama des principales bases de données}{7}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}\color {blue!45!black} Critères de choix et conditions d'accès}{7}{subsection.7.2}%
+\contentsline {section}{\numberline {8}\color {blue!45!black} Les outils de gestion bibliographique}{7}{section.8}%
+\contentsline {subsection}{\numberline {8.1}\color {blue!45!black} Principaux logiciels utilisés}{8}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}\color {blue!45!black} Avantages pour le chercheur}{8}{subsection.8.2}%
+\contentsline {section}{\numberline {9}Les étapes d'une recherche bibliographique}{8}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Définir le sujet de recherche}{8}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Identifier les mots-clés}{9}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Choisir les sources documentaires}{9}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}Effectuer la recherche et sélectionner les documents}{9}{subsection.9.4}%
+\contentsline {section}{\numberline {10}Évaluer la fiabilité des sources}{10}{section.10}%
+\contentsline {subsection}{\numberline {10.1}L'auteur et ses compétences}{10}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}La date de publication}{10}{subsection.10.2}%
+\contentsline {subsection}{\numberline {10.3}La qualité de la publication}{10}{subsection.10.3}%
+\contentsline {subsection}{\numberline {10.4}La méthode et les références}{10}{subsection.10.4}%
+\contentsline {section}{\numberline {11}Organisation des références bibliographiques}{11}{section.11}%
+\contentsline {section}{\numberline {12}Exemple pratique}{11}{section.12}%
+\contentsline {section}{\numberline {13}Les limites et les risques de la recherche numérique}{12}{section.13}%
+\contentsline {subsection}{\numberline {13.1}La surcharge d'informations (infobésité)}{12}{subsection.13.1}%
+\contentsline {subsection}{\numberline {13.2}Des publications de qualité inégale}{12}{subsection.13.2}%
+\contentsline {subsection}{\numberline {13.3}Les barrières économiques et l'accès payant}{13}{subsection.13.3}%
+\contentsline {subsection}{\numberline {13.4}Le plagiat et la mauvaise citation des sources}{13}{subsection.13.4}%
+\contentsline {subsection}{\numberline {13.5}Les risques liés aux données et à leur conservation}{13}{subsection.13.5}%
+\contentsline {section}{\numberline {14}Les bonnes pratiques pour une recherche rigoureuse et éthique}{13}{section.14}%
+\contentsline {subsection}{\numberline {14.1}Croiser plusieurs sources scientifiques}{14}{subsection.14.1}%
+\contentsline {subsection}{\numberline {14.2}Vérifier systématiquement les auteurs, les revues et les dates}{14}{subsection.14.2}%
+\contentsline {subsection}{\numberline {14.3}Citer chaque idée empruntée avec précision}{14}{subsection.14.3}%
+\contentsline {subsection}{\numberline {14.4}Respecter le droit d'auteur et les licences}{14}{subsection.14.4}%
+\contentsline {subsection}{\numberline {14.5}Sauvegarder et organiser ses fichiers}{14}{subsection.14.5}%
