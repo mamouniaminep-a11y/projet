@@ -1,20 +1,19 @@
-\begin{frame}[plain]
+\section{Introduction}
+
 	
-	
-	\begin{tcolorbox}[
-		colback=darkblue,
-		colframe=darkblue,
-		boxrule=0pt,
-		arc=0mm,
-		left=5mm,
-		top=3mm,
-		bottom=3mm
-		]
-		{\color{white}\Huge Introduction}
-	\end{tcolorbox}
-	
-	\vspace{4mm}
-	
+    \setbeamertemplate{enumerate item}{
+    	\begin{tikzpicture}
+    		\node[
+    		circle,
+    		fill=blue!80!black,
+    		text=white,
+    		minimum size=0.65cm,
+    		font=\bfseries
+    		] {\insertenumlabel};
+    	\end{tikzpicture}
+    }
+		
+\begin{frame}{Introduction}
 	
 	\begin{definitionbox}{Définition}
 		La recherche scientifique est une démarche organisée qui vise
@@ -30,7 +29,7 @@
 	\vspace{3mm}
 	
 	\begin{itemize}
-		\setlength{\itemsep}{5mm}
+		\setlength{\itemsep}{0.1mm}
 		
 		\item[\textcolor{purple}{\Large$\blacktriangleright$}]
 		Les ressources scientifiques sont de plus en plus
@@ -50,5 +49,4 @@
 		il permet de la rendre plus efficace lorsqu'il est utilisé
 		de manière critique.
 	\end{ideebox}
-	
 \end{frame}

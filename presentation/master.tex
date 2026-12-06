@@ -1,23 +1,87 @@
 \documentclass[aspectratio=169,11pt]{beamer}
+\usetheme{madrid}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
 \usepackage{lmodern}
 \usepackage{xcolor}
-\usepackage{booktabs}
-\usetheme{Madrid}
-\usecolortheme{whale}
-\setbeamertemplate{navigation symbols}{}
-\setbeamertemplate{footline}[frame number]
-\setbeamertemplate{itemize item}{\color{blue!70!black}$\blacktriangleright$}
-\definecolor{navy}{RGB}{18,48,82}
+\usepackage[most]{tcolorbox}
+
+\definecolor{darkblue}{RGB}{18,48,82}
 \definecolor{cyanblue}{RGB}{28,125,170}
 \definecolor{lightblue}{RGB}{230,241,248}
-\setbeamercolor{structure}{fg=navy}
-\setbeamercolor{frametitle}{fg=white,bg=navy}
-\setbeamercolor{block title}{fg=white,bg=cyanblue}
-\setbeamercolor{block body}{fg=black,bg=lightblue}
-\setbeamercolor{block title alerted}{fg=white,bg=red!75!black}
-\setbeamercolor{block body alerted}{fg=black,bg=red!8}
-\setbeamertemplate{blocks}[rounded][shadow=true]
-\setbeamersize{text margin left=8mm,text margin right=8mm}
+\definecolor{navy}{RGB}{18,48,82}
+
+
+\newenvironment{definitionbox}
+{\begin{block}{Définition}}
+	{\end{block}}
+
+\newenvironment{ideebox}
+{\begin{alertblock}{Idée importante}}
+	{\end{alertblock}}
+
+\newenvironment{conclusionbox}
+{\begin{block}{Conclusion}}
+	{\end{block}}
+	
+	\title{La recherche scientifique à l'ère du numérique}
+\begin{document}
+	
+
+	\begin{frame}
+		\institute{
+			École Nationale de Technologie Avancée\\
+			Université Ibn Zohr
+		}
+		
+		\date{Année universitaire 2026--2027}
+		\date{}
+		\titlepage
+		
+
+		
+		\begin{minipage}{0.55\textwidth}
+			\textbf{Réalisé par :}
+			\begin{itemize}
+				\item BORROU Omar
+				\item MAMOUNI ALAOUI Amine
+				\item AHERRA Nisrine
+				\item EL AYADI Hossam
+				\item EL BAROUDI Moad
+			\end{itemize}
+		\end{minipage}
+		\hfill
+		\begin{minipage}{0.35\textwidth}
+			\textbf{Encadré par :}\\[0.4cm]
+			PROF A.JIBOUNI
+		\end{minipage}
+		
+		\institute{
+			École Nationale de Technologie Avancée\\
+			Université Ibn Zohr
+		}
+		
+		\date{Année universitaire 2026--2027}
+		
+		
+		
+		
+		
+		
+	\end{frame}
+	
+	\begin{frame}{Plan de la présentation}
+		\tableofcontents
+	\end{frame}
+	
+	\input{introduction}
+	
+	\input{axe_1}
+	\input{axe_2}
+	\input{axe_3}
+	\input{axe_4}
+	
+	\input{conclusion}
+	
+\end{document}
