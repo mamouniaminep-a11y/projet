@@ -1,0 +1,41 @@
+\babel@toc {french}{}\relax 
+\contentsline {section}{\numberline {1}\color {blue!60!black}Définition et évolution de la recherche numérique}{5}{}%
+\contentsline {section}{\numberline {2}\color {blue!60!black}Les principales technologies numériques}{5}{}%
+\contentsline {section}{\numberline {3}\color {blue!60!black}Les avantages de la transformation numérique}{6}{}%
+\contentsline {section}{\numberline {4}\color {blue!60!black}Les défis et les limites}{6}{}%
+\contentsline {section}{\numberline {5}\color {blue!60!black}Perspectives et conclusion}{6}{}%
+\contentsline {section}{\numberline {6}\color {blue!60!black} Les moteurs de recherche scientifiques}{8}{}%
+\contentsline {subsection}{\numberline {6.1}Le rôle de Google Scholar}{8}{}%
+\contentsline {subsection}{\numberline {6.2}Les fonctionnalités principales}{8}{}%
+\contentsline {subsection}{\numberline {6.3}Vigilance face aux résultats en ligne}{8}{}%
+\contentsline {section}{\numberline {7}\color {blue!60!black}Les bases de données scientifiques}{8}{}%
+\contentsline {subsection}{\numberline {7.1}Les principales bases de données}{8}{}%
+\contentsline {subsection}{\numberline {7.2}Critères de choix et conditions d'accès}{9}{}%
+\contentsline {section}{\numberline {8}\color {blue!60!black}Les outils de gestion bibliographique}{9}{}%
+\contentsline {subsection}{\numberline {8.1}Les principaux logiciels}{9}{}%
+\contentsline {subsection}{\numberline {8.2}Les avantages}{9}{}%
+\contentsline {section}{\numberline {9}\color {blue!60!black}Les étapes d'une recherche bibliographique}{10}{}%
+\contentsline {subsection}{\numberline {9.1}Définir le sujet de recherche}{10}{}%
+\contentsline {subsection}{\numberline {9.2}Identifier les mots-clés}{10}{}%
+\contentsline {subsection}{\numberline {9.3}Choisir les sources documentaires}{10}{}%
+\contentsline {subsection}{\numberline {9.4}Effectuer la recherche et sélectionner les documents}{11}{}%
+\contentsline {section}{\numberline {10}\color {blue!60!black}Évaluer la fiabilité des sources}{11}{}%
+\contentsline {subsection}{\numberline {10.1}L'auteur et ses compétences}{11}{}%
+\contentsline {subsection}{\numberline {10.2}La date de publication}{11}{}%
+\contentsline {subsection}{\numberline {10.3}La qualité de la publication}{12}{}%
+\contentsline {subsection}{\numberline {10.4}La méthode et les références}{12}{}%
+\contentsline {section}{\numberline {11}\color {blue!60!black}Organisation des références bibliographiques}{12}{}%
+\contentsline {section}{\numberline {12}Exemple pratique}{13}{}%
+\contentsline {section}{\numberline {13}\color {blue!60!black} Les limites et les risques de la recherche numérique}{14}{}%
+\contentsline {subsection}{\numberline {13.1}La surcharge d'informations (infobésité)}{14}{}%
+\contentsline {subsection}{\numberline {13.2}Des publications de qualité inégale}{14}{}%
+\contentsline {subsection}{\numberline {13.3}Les barrières économiques et l'accès payant}{14}{}%
+\contentsline {subsection}{\numberline {13.4}Le plagiat et la mauvaise citation des sources}{14}{}%
+\contentsline {subsection}{\numberline {13.5}Les risques liés aux données et à leur conservation}{15}{}%
+\contentsline {section}{\numberline {14}\color {blue!60!black} Les bonnes pratiques pour une recherche rigoureuse et éthique}{15}{}%
+\contentsline {subsection}{\numberline {14.1}Croiser plusieurs sources scientifiques}{15}{}%
+\contentsline {subsection}{\numberline {14.2}Vérifier systématiquement les auteurs, les revues et les dates}{15}{}%
+\contentsline {subsection}{\numberline {14.3}Citer chaque idée empruntée avec précision}{16}{}%
+\contentsline {subsection}{\numberline {14.4}Respecter le droit d'auteur et les licences}{16}{}%
+\contentsline {subsection}{\numberline {14.5}Sauvegarder et organiser ses fichiers}{16}{}%
+\contentsline {section}{\numberline {15}\color {blue!60!black} Exemple pratique}{16}{}%
